@@ -1,0 +1,94 @@
+body {
+    background-color: #fff;
+    color: #000;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.barra-branca {
+    background-color: #555252;
+    width: 100vw;
+    min-height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* Adicionado para referência do absolute */
+}
+
+.img {
+    width: 8vw;
+    min-width: 60px;
+    max-width: 100px;
+    height: auto;
+    position: absolute;
+    /* Adicionado */
+    left: 2vw;
+    /* Adicionado */
+    top: 50%;
+    /* Centraliza verticalmente */
+    transform: translateY(-50%);
+    /* Centraliza verticalmente */
+    margin-left: 0;
+    /* Removido */
+}
+
+.header-container {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70vw;
+    pointer-events: none;
+    /* impede clique sobre o header se necessário */
+}
+
+.header-container h1 {
+    color: #fff;
+    font-size: 2vw;
+    margin: 0;
+    text-align: center;
+    word-break: break-word;
+}
+
+.lupa {
+    position: absolute;
+    right: 2vw;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2.5vw;
+    min-width: 20px;
+    max-width: 30px;
+    height: auto;
+    margin-left: 1vw;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 700px) {
+    .barra-branca {
+        min-height: 140px;
+    }
+
+    .header-container h1 {
+        font-size: 4vw;
+    }
+
+    .img,
+    .lupa {
+        width: 40px;
+        max-width: 40px;
+    }
+
+    .header-container {
+        width: 90vw;
+    }
+}
